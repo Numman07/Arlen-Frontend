@@ -51,7 +51,10 @@ online.
 
 ## Structure
 
-- `index.html` — the whole site (markup, styles, and script)
+- `index.html` — page structure
+- `css/style.css` — all styles
+- `js/data.js` — catalog data (looks, rail pieces, sizes)
+- `js/app.js` — carousel, rail, product detail, bag, and account logic
 - `assets/` — model, garment, and product photography (256 images)
 
 ## Notes
